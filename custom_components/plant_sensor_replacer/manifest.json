@@ -1,13 +1,13 @@
 {
   "domain": "plant_sensor_replacer",
   "name": "Plant Sensor Replacer",
-  "codeowners": ["@YOUR_GITHUB_USER"],
+  "codeowners": ["@mrtajniak"],
   "config_flow": true,
   "dependencies": [],
-  "documentation": "https://github.com/YOUR_GITHUB_USER/plant-sensor-replacer",
+  "documentation": "https://github.com/mrtajniak/plant-sensor-replace",
   "integration_type": "helper",
   "iot_class": "calculated",
-  "issue_tracker": "https://github.com/YOUR_GITHUB_USER/plant-sensor-replacer/issues",
+  "issue_tracker": "https://github.com/mrtajniak/plant-sensor-replace/issues",
   "requirements": [],
   "version": "1.0.0"
 }

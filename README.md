@@ -22,7 +22,7 @@ odpytywane ani zmieniane w samym urządzeniu.
 ### HACS (repozytorium niestandardowe)
 
 1. HACS → menu ⋮ → **Custom repositories**.
-2. Wklej adres tego repozytorium, kategoria **Integration**.
+2. Wklej `https://github.com/mrtajniak/plant-sensor-replace`, kategoria **Integration**.
 3. Zainstaluj **Plant Sensor Replacer** i zrestartuj Home Assistant.
 
 ### Ręcznie
