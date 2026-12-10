@@ -1,0 +1,48 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Replace a plant sensor",
+        "description": "Pick a sensor that reports the wrong type (e.g. a soil probe that claims to be air humidity). A copy with the correct type will be created so the Plant integration can use it.",
+        "data": {
+          "source_entity_id": "Source sensor",
+          "sensor_type": "New sensor type",
+          "name": "Name",
+          "link_device": "Attach to the source sensor's device",
+          "hide_source": "Hide the original sensor"
+        },
+        "data_description": {
+          "name": "Leave empty to use the source name with a suffix, e.g. \"Monstera Soil moisture\"."
+        }
+      }
+    },
+    "error": {
+      "entity_not_found": "This entity does not exist."
+    },
+    "abort": {
+      "already_configured": "This sensor is already replaced with this type."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Plant Sensor Replacer options",
+        "data": {
+          "source_entity_id": "Source sensor",
+          "link_device": "Attach to the source sensor's device",
+          "hide_source": "Hide the original sensor"
+        }
+      }
+    }
+  },
+  "selector": {
+    "sensor_type": {
+      "options": {
+        "moisture": "Soil moisture",
+        "temperature": "Soil temperature",
+        "illuminance": "Illuminance",
+        "conductivity": "Soil conductivity"
+      }
+    }
+  }
+}

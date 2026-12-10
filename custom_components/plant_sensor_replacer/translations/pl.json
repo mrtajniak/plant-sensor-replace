@@ -1,0 +1,48 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Zamień czujnik rośliny",
+        "description": "Wybierz czujnik, który zgłasza zły typ (np. sonda glebowa udająca czujnik wilgotności powietrza). Zostanie utworzona kopia z poprawnym typem, której może używać integracja Plant.",
+        "data": {
+          "source_entity_id": "Czujnik źródłowy",
+          "sensor_type": "Nowy typ czujnika",
+          "name": "Nazwa",
+          "link_device": "Podepnij pod urządzenie czujnika źródłowego",
+          "hide_source": "Ukryj oryginalny czujnik"
+        },
+        "data_description": {
+          "name": "Zostaw puste, aby użyć nazwy źródła z dopiskiem, np. \"Monstera Soil moisture\"."
+        }
+      }
+    },
+    "error": {
+      "entity_not_found": "Ta encja nie istnieje."
+    },
+    "abort": {
+      "already_configured": "Ten czujnik jest już zamieniony na ten typ."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opcje Plant Sensor Replacer",
+        "data": {
+          "source_entity_id": "Czujnik źródłowy",
+          "link_device": "Podepnij pod urządzenie czujnika źródłowego",
+          "hide_source": "Ukryj oryginalny czujnik"
+        }
+      }
+    }
+  },
+  "selector": {
+    "sensor_type": {
+      "options": {
+        "moisture": "Wilgotność gleby",
+        "temperature": "Temperatura gleby",
+        "illuminance": "Natężenie światła",
+        "conductivity": "Przewodność gleby"
+      }
+    }
+  }
+}
