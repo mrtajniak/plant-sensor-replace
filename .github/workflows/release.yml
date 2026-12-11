@@ -10,6 +10,10 @@ on:
 permissions:
   contents: write
 
+# The Gitea mirror can deliver the same tag push twice; run one at a time.
+concurrency:
+  group: release-${{ github.ref }}
+
 jobs:
   release:
     if: github.server_url == 'https://github.com'
